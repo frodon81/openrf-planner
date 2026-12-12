@@ -5,12 +5,15 @@
 <p>
   <img alt="License: MIT" src="https://img.shields.io/badge/license-MIT-22c55e">
   <img alt="No build step" src="https://img.shields.io/badge/build-none-38bdf8">
-  <img alt="Tests" src="https://img.shields.io/badge/tests-42%20passing-34d399">
+  <img alt="Tests" src="https://img.shields.io/badge/tests-48%20passing-34d399">
   <img alt="Presets" src="https://img.shields.io/badge/AP%20presets-382-a78bfa">
   <img alt="Wi-Fi 7" src="https://img.shields.io/badge/Wi--Fi%207-53%20devices-f472b6">
+  <a href="https://frodon81.github.io/openrf-planner/"><img alt="Live demo" src="https://img.shields.io/badge/demo-live-38bdf8"></a>
 </p>
 
 ![OpenRF Planner — интерфейс](docs/screenshots/hero-dark.svg)
+
+**Демо:** https://frodon81.github.io/openrf-planner/
 
 OpenRF Planner — это самостоятельная open-source реализация планировщика радиопокрытия внутри зданий.
 Приложение работает целиком в браузере: один статический сайт без сборки, без бэкенда, без телеметрии.
@@ -129,7 +132,7 @@ npx serve -l 4173
 | Новый / открыть / сохранить | `Ctrl+N` / `Ctrl+O` / `Ctrl+S` |
 | Пересчитать покрытие | `Ctrl+Enter` |
 | Вписать план | `F` |
-| Тип предсказания | `1…8` |
+| Тип предсказания | `1…9` |
 | Справка | `?` |
 
 Колесо мыши — масштаб, перетаскивание пустого места — панорама, `Esc` — отмена инструмента.
