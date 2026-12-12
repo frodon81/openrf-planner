@@ -1,0 +1,24 @@
+# OS / editor
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+
+# Node
+node_modules/
+npm-debug.log*
+
+# Local data and exports
+*.openrf.json
+!examples/*.openrf.json
+coverage-*.png
+report-*.html
+
+# Python
+__pycache__/
+*.pyc
+
+# Temp
+*.tmp
+*.log
