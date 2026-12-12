@@ -1,0 +1,928 @@
+{
+  "schema": "openrf-planner/1",
+  "meta": {
+    "name": "Northwind office — demo",
+    "client": "",
+    "address": "",
+    "author": "",
+    "notes": "",
+    "createdAt": "2026-12-10T21:10:42.352Z",
+    "updatedAt": "2026-12-10T21:10:42.353Z"
+  },
+  "settings": {
+    "environment": "office",
+    "rxHeight": 1.2,
+    "noiseFigure": 7,
+    "cableLossDb": 0.5,
+    "floorLossDb": 15,
+    "resolution": 0.5,
+    "maxRangeM": 90,
+    "thresholdDbm": -67,
+    "serverThresholdDbm": -75,
+    "autoCalc": true,
+    "prediction": "rssi",
+    "palette": "turbo",
+    "showHeatmap": true,
+    "showWalls": true,
+    "showZones": true,
+    "showLabels": true,
+    "showGrid": true,
+    "showRings": false,
+    "showRefPoints": true,
+    "opacity": 0.78,
+    "lastOpenAt": "2026-12-10T21:10:42.353Z"
+  },
+  "activeFloorId": "floor_452c59b4ba73dff7",
+  "floors": [
+    {
+      "id": "floor_452c59b4ba73dff7",
+      "name": "Ground floor",
+      "elevation": 0,
+      "bounds": {
+        "w": 42,
+        "h": 28
+      },
+      "plan": {
+        "image": null,
+        "x": 0,
+        "y": 0,
+        "w": 42,
+        "h": 28,
+        "opacity": 0.55
+      },
+      "walls": [
+        {
+          "id": "wall_525f6388572fdd4d",
+          "a": {
+            "x": 0,
+            "y": 0
+          },
+          "b": {
+            "x": 42,
+            "y": 0
+          },
+          "materialId": "concrete250"
+        },
+        {
+          "id": "wall_83eac13edc96e58a",
+          "a": {
+            "x": 42,
+            "y": 0
+          },
+          "b": {
+            "x": 42,
+            "y": 28
+          },
+          "materialId": "concrete250"
+        },
+        {
+          "id": "wall_08c84b82908e8e1a",
+          "a": {
+            "x": 42,
+            "y": 28
+          },
+          "b": {
+            "x": 0,
+            "y": 28
+          },
+          "materialId": "concrete250"
+        },
+        {
+          "id": "wall_cbcc71721e79c685",
+          "a": {
+            "x": 0,
+            "y": 28
+          },
+          "b": {
+            "x": 0,
+            "y": 0
+          },
+          "materialId": "concrete250"
+        },
+        {
+          "id": "wall_7b3af4d769175c85",
+          "a": {
+            "x": 0,
+            "y": 9
+          },
+          "b": {
+            "x": 11,
+            "y": 9
+          },
+          "materialId": "brick100"
+        },
+        {
+          "id": "wall_d56d4108a3f7b1f8",
+          "a": {
+            "x": 13,
+            "y": 9
+          },
+          "b": {
+            "x": 26,
+            "y": 9
+          },
+          "materialId": "brick100"
+        },
+        {
+          "id": "wall_de18845ff426f6b7",
+          "a": {
+            "x": 28,
+            "y": 9
+          },
+          "b": {
+            "x": 42,
+            "y": 9
+          },
+          "materialId": "brick100"
+        },
+        {
+          "id": "wall_07f42f03cde3e2d0",
+          "a": {
+            "x": 0,
+            "y": 19
+          },
+          "b": {
+            "x": 9,
+            "y": 19
+          },
+          "materialId": "brick100"
+        },
+        {
+          "id": "wall_2e4197fb5aeceea9",
+          "a": {
+            "x": 11,
+            "y": 19
+          },
+          "b": {
+            "x": 31,
+            "y": 19
+          },
+          "materialId": "brick100"
+        },
+        {
+          "id": "wall_c3093f8fbf0267cf",
+          "a": {
+            "x": 33,
+            "y": 19
+          },
+          "b": {
+            "x": 42,
+            "y": 19
+          },
+          "materialId": "brick100"
+        },
+        {
+          "id": "wall_2add8149b9f89399",
+          "a": {
+            "x": 13,
+            "y": 0
+          },
+          "b": {
+            "x": 13,
+            "y": 3
+          },
+          "materialId": "drywall"
+        },
+        {
+          "id": "wall_1598c0918b4cdcb5",
+          "a": {
+            "x": 13,
+            "y": 5
+          },
+          "b": {
+            "x": 13,
+            "y": 9
+          },
+          "materialId": "drywall"
+        },
+        {
+          "id": "wall_087be134aea4e5cb",
+          "a": {
+            "x": 26,
+            "y": 0
+          },
+          "b": {
+            "x": 26,
+            "y": 4
+          },
+          "materialId": "drywall"
+        },
+        {
+          "id": "wall_b13bf7ccf5ceed47",
+          "a": {
+            "x": 26,
+            "y": 6
+          },
+          "b": {
+            "x": 26,
+            "y": 9
+          },
+          "materialId": "drywall"
+        },
+        {
+          "id": "wall_fbb13ca6fb2bdb53",
+          "a": {
+            "x": 34,
+            "y": 0
+          },
+          "b": {
+            "x": 34,
+            "y": 9
+          },
+          "materialId": "brick100"
+        },
+        {
+          "id": "wall_5dacb37dbe25895d",
+          "a": {
+            "x": 13,
+            "y": 4.5
+          },
+          "b": {
+            "x": 26,
+            "y": 4.5
+          },
+          "materialId": "glass"
+        },
+        {
+          "id": "wall_9978c0666d9bd2ec",
+          "a": {
+            "x": 9,
+            "y": 19
+          },
+          "b": {
+            "x": 9,
+            "y": 28
+          },
+          "materialId": "brick100"
+        },
+        {
+          "id": "wall_4491a805496481b4",
+          "a": {
+            "x": 22,
+            "y": 19
+          },
+          "b": {
+            "x": 22,
+            "y": 28
+          },
+          "materialId": "brick200"
+        },
+        {
+          "id": "wall_b8a0b8bdb242ee4d",
+          "a": {
+            "x": 31,
+            "y": 19
+          },
+          "b": {
+            "x": 31,
+            "y": 23
+          },
+          "materialId": "brick200"
+        },
+        {
+          "id": "wall_2e339785c9041a75",
+          "a": {
+            "x": 31,
+            "y": 25
+          },
+          "b": {
+            "x": 31,
+            "y": 28
+          },
+          "materialId": "reinforced"
+        },
+        {
+          "id": "wall_4c393e81fcda6676",
+          "a": {
+            "x": 22,
+            "y": 23
+          },
+          "b": {
+            "x": 31,
+            "y": 23
+          },
+          "materialId": "concrete150"
+        },
+        {
+          "id": "wall_035d24573ea9652c",
+          "a": {
+            "x": 12,
+            "y": 9
+          },
+          "b": {
+            "x": 12,
+            "y": 12
+          },
+          "materialId": "drywall"
+        }
+      ],
+      "zones": [
+        {
+          "id": "zone_d12bcc3abf04dddf",
+          "name": "Meeting room",
+          "points": [
+            {
+              "x": 13,
+              "y": 0
+            },
+            {
+              "x": 26,
+              "y": 0
+            },
+            {
+              "x": 26,
+              "y": 4.5
+            },
+            {
+              "x": 13,
+              "y": 4.5
+            }
+          ],
+          "type": "meeting"
+        },
+        {
+          "id": "zone_ff4d848d5082ba7f",
+          "name": "Server room",
+          "points": [
+            {
+              "x": 31,
+              "y": 19
+            },
+            {
+              "x": 42,
+              "y": 19
+            },
+            {
+              "x": 42,
+              "y": 28
+            },
+            {
+              "x": 31,
+              "y": 28
+            }
+          ],
+          "type": "server"
+        },
+        {
+          "id": "zone_3d35c47ce4f3b8c6",
+          "name": "Reception",
+          "points": [
+            {
+              "x": 0,
+              "y": 19
+            },
+            {
+              "x": 9,
+              "y": 19
+            },
+            {
+              "x": 9,
+              "y": 28
+            },
+            {
+              "x": 0,
+              "y": 28
+            }
+          ],
+          "type": "open"
+        },
+        {
+          "id": "zone_48a59f62025cc66a",
+          "name": "Elevator hall",
+          "points": [
+            {
+              "x": 22,
+              "y": 23
+            },
+            {
+              "x": 31,
+              "y": 23
+            },
+            {
+              "x": 31,
+              "y": 28
+            },
+            {
+              "x": 22,
+              "y": 28
+            }
+          ],
+          "type": "elevatorZone"
+        }
+      ],
+      "aps": [
+        {
+          "id": "ap_15c030ba6a531fee",
+          "presetId": "ubiquiti-unifi-u7-pro-6",
+          "name": "AP-1",
+          "ssid": "NW-Corp",
+          "x": 6,
+          "y": 4.5,
+          "band": "5",
+          "channel": 36,
+          "width": 80,
+          "txPower": 20.5,
+          "antennaGain": 6,
+          "streams": 2,
+          "portMbps": 2500,
+          "enabled": true,
+          "color": "#22d3ee",
+          "heightM": 2.8,
+          "notes": ""
+        },
+        {
+          "id": "ap_c3f8d74b065789a7",
+          "presetId": "ubiquiti-unifi-u7-pro-max-7",
+          "name": "AP-2",
+          "ssid": "NW-Corp",
+          "x": 19.5,
+          "y": 4.5,
+          "band": "5",
+          "channel": 100,
+          "width": 80,
+          "txPower": 22.5,
+          "antennaGain": 6,
+          "streams": 4,
+          "portMbps": 2500,
+          "enabled": true,
+          "color": "#a78bfa",
+          "heightM": 2.8,
+          "notes": ""
+        },
+        {
+          "id": "ap_e7c526425702e0e6",
+          "presetId": "tp-link-omada-eap773-23",
+          "name": "AP-3",
+          "ssid": "NW-Corp",
+          "x": 37.5,
+          "y": 4.5,
+          "band": "5",
+          "channel": 116,
+          "width": 80,
+          "txPower": 22.5,
+          "antennaGain": 6,
+          "streams": 4,
+          "portMbps": 10000,
+          "enabled": true,
+          "color": "#f472b6",
+          "heightM": 2.8,
+          "notes": ""
+        },
+        {
+          "id": "ap_a9cd6119486dd0f8",
+          "presetId": "aruba-campus-ap-635-37",
+          "name": "AP-4",
+          "ssid": "NW-Corp",
+          "x": 5,
+          "y": 23.5,
+          "band": "5",
+          "channel": 52,
+          "width": 80,
+          "txPower": 21.5,
+          "antennaGain": 6,
+          "streams": 4,
+          "portMbps": 2500,
+          "enabled": true,
+          "color": "#fbbf24",
+          "heightM": 2.8,
+          "notes": ""
+        },
+        {
+          "id": "ap_4e1725d8c5d09507",
+          "presetId": "cisco-meraki-cw9178-44",
+          "name": "AP-5",
+          "ssid": "NW-Corp",
+          "x": 16,
+          "y": 23.5,
+          "band": "5",
+          "channel": 36,
+          "width": 80,
+          "txPower": 22.5,
+          "antennaGain": 6,
+          "streams": 4,
+          "portMbps": 10000,
+          "enabled": true,
+          "color": "#34d399",
+          "heightM": 2.8,
+          "notes": ""
+        },
+        {
+          "id": "ap_916ef85dd16bd21f",
+          "presetId": "ubiquiti-unifi-u6-enterprise-3",
+          "name": "AP-6",
+          "ssid": "NW-Corp",
+          "x": 36,
+          "y": 23.5,
+          "band": "5",
+          "channel": 100,
+          "width": 80,
+          "txPower": 21.5,
+          "antennaGain": 6,
+          "streams": 4,
+          "portMbps": 2500,
+          "enabled": true,
+          "color": "#fb7185",
+          "heightM": 2.8,
+          "notes": ""
+        }
+      ],
+      "refPoints": [
+        {
+          "id": "ref_d4478aa6d20c071c",
+          "x": 6,
+          "y": 2.4,
+          "label": "Reception desk"
+        },
+        {
+          "id": "ref_5a9a3a489946d63e",
+          "x": 19.5,
+          "y": 7.2,
+          "label": "Meeting room"
+        },
+        {
+          "id": "ref_9ad79be28d3b7d57",
+          "x": 36,
+          "y": 21,
+          "label": "Server rack"
+        },
+        {
+          "id": "ref_4fdeef539c111089",
+          "x": 16,
+          "y": 23.5,
+          "label": "Open space"
+        }
+      ],
+      "survey": []
+    },
+    {
+      "id": "floor_2104fb72dc01e474",
+      "name": "First floor",
+      "elevation": 3.2,
+      "bounds": {
+        "w": 42,
+        "h": 28
+      },
+      "plan": {
+        "image": null,
+        "x": 0,
+        "y": 0,
+        "w": 42,
+        "h": 28,
+        "opacity": 0.55
+      },
+      "walls": [
+        {
+          "id": "wall_1d8e6fa404e24daf",
+          "a": {
+            "x": 0,
+            "y": 0
+          },
+          "b": {
+            "x": 42,
+            "y": 0
+          },
+          "materialId": "concrete250"
+        },
+        {
+          "id": "wall_e94e01be4c76f180",
+          "a": {
+            "x": 42,
+            "y": 0
+          },
+          "b": {
+            "x": 42,
+            "y": 28
+          },
+          "materialId": "concrete250"
+        },
+        {
+          "id": "wall_0706f8cef0feec62",
+          "a": {
+            "x": 42,
+            "y": 28
+          },
+          "b": {
+            "x": 0,
+            "y": 28
+          },
+          "materialId": "concrete250"
+        },
+        {
+          "id": "wall_8f673536b29dd990",
+          "a": {
+            "x": 0,
+            "y": 28
+          },
+          "b": {
+            "x": 0,
+            "y": 0
+          },
+          "materialId": "concrete250"
+        },
+        {
+          "id": "wall_cb178402eb172c78",
+          "a": {
+            "x": 0,
+            "y": 10
+          },
+          "b": {
+            "x": 14,
+            "y": 10
+          },
+          "materialId": "brick100"
+        },
+        {
+          "id": "wall_9876b6118c0842e6",
+          "a": {
+            "x": 16,
+            "y": 10
+          },
+          "b": {
+            "x": 42,
+            "y": 10
+          },
+          "materialId": "brick100"
+        },
+        {
+          "id": "wall_d0742f9e85789e5a",
+          "a": {
+            "x": 0,
+            "y": 20
+          },
+          "b": {
+            "x": 12,
+            "y": 20
+          },
+          "materialId": "brick100"
+        },
+        {
+          "id": "wall_ae81cf115b7bdf51",
+          "a": {
+            "x": 14,
+            "y": 20
+          },
+          "b": {
+            "x": 42,
+            "y": 20
+          },
+          "materialId": "brick100"
+        },
+        {
+          "id": "wall_c8c2de1e6be6d47f",
+          "a": {
+            "x": 14,
+            "y": 0
+          },
+          "b": {
+            "x": 14,
+            "y": 10
+          },
+          "materialId": "drywall"
+        },
+        {
+          "id": "wall_9fcb750c5c24f710",
+          "a": {
+            "x": 28,
+            "y": 0
+          },
+          "b": {
+            "x": 28,
+            "y": 10
+          },
+          "materialId": "drywall"
+        },
+        {
+          "id": "wall_39e7f90300c37286",
+          "a": {
+            "x": 12,
+            "y": 20
+          },
+          "b": {
+            "x": 12,
+            "y": 28
+          },
+          "materialId": "drywall"
+        },
+        {
+          "id": "wall_5ccd45165908bc61",
+          "a": {
+            "x": 26,
+            "y": 20
+          },
+          "b": {
+            "x": 26,
+            "y": 28
+          },
+          "materialId": "glass"
+        },
+        {
+          "id": "wall_33155696880985a7",
+          "a": {
+            "x": 34,
+            "y": 10
+          },
+          "b": {
+            "x": 34,
+            "y": 20
+          },
+          "materialId": "brick200"
+        },
+        {
+          "id": "wall_c2d3479913e1f2a4",
+          "a": {
+            "x": 20,
+            "y": 10
+          },
+          "b": {
+            "x": 20,
+            "y": 20
+          },
+          "materialId": "drywall"
+        }
+      ],
+      "zones": [
+        {
+          "id": "zone_c24b7911b82dcf68",
+          "name": "Focus rooms",
+          "points": [
+            {
+              "x": 28,
+              "y": 0
+            },
+            {
+              "x": 42,
+              "y": 0
+            },
+            {
+              "x": 42,
+              "y": 10
+            },
+            {
+              "x": 28,
+              "y": 10
+            }
+          ],
+          "type": "meeting"
+        },
+        {
+          "id": "zone_9f5d62b87dad6281",
+          "name": "Lab",
+          "points": [
+            {
+              "x": 34,
+              "y": 10
+            },
+            {
+              "x": 42,
+              "y": 10
+            },
+            {
+              "x": 42,
+              "y": 20
+            },
+            {
+              "x": 34,
+              "y": 20
+            }
+          ],
+          "type": "utility"
+        },
+        {
+          "id": "zone_df4ac4efd33d51ee",
+          "name": "Lounge",
+          "points": [
+            {
+              "x": 0,
+              "y": 20
+            },
+            {
+              "x": 26,
+              "y": 20
+            },
+            {
+              "x": 26,
+              "y": 28
+            },
+            {
+              "x": 0,
+              "y": 28
+            }
+          ],
+          "type": "open"
+        }
+      ],
+      "aps": [
+        {
+          "id": "ap_50058ff7a0990951",
+          "presetId": "tp-link-omada-eap783-24",
+          "name": "AP-1",
+          "ssid": "NW-Corp",
+          "x": 7,
+          "y": 5,
+          "band": "5",
+          "channel": 36,
+          "width": 80,
+          "txPower": 22.5,
+          "antennaGain": 6,
+          "streams": 4,
+          "portMbps": 10000,
+          "enabled": true,
+          "color": "#22d3ee",
+          "heightM": 2.8,
+          "notes": ""
+        },
+        {
+          "id": "ap_0741633303849fbc",
+          "presetId": "ubiquiti-unifi-u7-pro-wall-8",
+          "name": "AP-2",
+          "ssid": "NW-Corp",
+          "x": 21,
+          "y": 5,
+          "band": "5",
+          "channel": 100,
+          "width": 80,
+          "txPower": 20.5,
+          "antennaGain": 5,
+          "streams": 2,
+          "portMbps": 2500,
+          "enabled": true,
+          "color": "#a78bfa",
+          "heightM": 2.8,
+          "notes": ""
+        },
+        {
+          "id": "ap_e76ca773942f8da1",
+          "presetId": "ruckus-r770-51",
+          "name": "AP-3",
+          "ssid": "NW-Corp",
+          "x": 35,
+          "y": 5,
+          "band": "5",
+          "channel": 116,
+          "width": 80,
+          "txPower": 22.5,
+          "antennaGain": 6,
+          "streams": 4,
+          "portMbps": 10000,
+          "enabled": true,
+          "color": "#f472b6",
+          "heightM": 2.8,
+          "notes": ""
+        },
+        {
+          "id": "ap_a378f814403dac22",
+          "presetId": "juniper-mist-ap47-133",
+          "name": "AP-4",
+          "ssid": "NW-Corp",
+          "x": 9,
+          "y": 24,
+          "band": "5",
+          "channel": 52,
+          "width": 80,
+          "txPower": 22.5,
+          "antennaGain": 6,
+          "streams": 4,
+          "portMbps": 5000,
+          "enabled": true,
+          "color": "#fbbf24",
+          "heightM": 2.8,
+          "notes": ""
+        },
+        {
+          "id": "ap_79f3523af0816a8e",
+          "presetId": "zyxel-nwa130be-63",
+          "name": "AP-5",
+          "ssid": "NW-Guest",
+          "x": 31,
+          "y": 24,
+          "band": "5",
+          "channel": 36,
+          "width": 80,
+          "txPower": 21.5,
+          "antennaGain": 6,
+          "streams": 2,
+          "portMbps": 2500,
+          "enabled": true,
+          "color": "#34d399",
+          "heightM": 2.8,
+          "notes": ""
+        }
+      ],
+      "refPoints": [
+        {
+          "id": "ref_3c99d2f4b8999eed",
+          "x": 7,
+          "y": 5,
+          "label": "Desk cluster"
+        },
+        {
+          "id": "ref_53e2b9743d3d8f6b",
+          "x": 31,
+          "y": 24,
+          "label": "Lounge"
+        }
+      ],
+      "survey": []
+    }
+  ]
+}
