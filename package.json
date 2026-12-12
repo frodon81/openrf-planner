@@ -1,0 +1,24 @@
+{
+  "name": "openrf-planner",
+  "version": "1.2.0",
+  "description": "Open-source Wi-Fi / indoor RF coverage planner with heatmaps, wall attenuation, multi-floor projects and a large access point catalogue.",
+  "type": "module",
+  "private": false,
+  "license": "MIT",
+  "keywords": ["wifi", "wi-fi", "heatmap", "rf", "planning", "site-survey", "itu-r-p1238", "canvas"],
+  "scripts": {
+    "start": "python -m http.server 4173",
+    "serve": "python -m http.server 4173",
+    "test": "node --test \"tests/*.test.js\"",
+    "check": "node --check js/main.js && node --check js/ui.js && node --check js/editor.js && node --check js/render.js && node scripts/check-imports.mjs"
+  },
+  "engines": { "node": ">=18" },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/frodon81/openrf-planner.git"
+  },
+  "homepage": "https://frodon81.github.io/openrf-planner/",
+  "bugs": {
+    "url": "https://github.com/frodon81/openrf-planner/issues"
+  }
+}
